@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>College Management System</h1>
+        <p>Manage your academic activities in one place</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#students">Students</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#fees">Fees</a>
+        <a href="#results">Results</a>
+    </nav>
+
+    <main>
+        <section id="home" class="welcome">
+            <h2>Welcome to Student Dashboard</h2>
+            <p>Access your college information easily.</p>
+        </section>
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="studentCount">120</p>
+            </div>
+
+            <div class="card">
+                <h3>Attendance</h3>
+                <p>95%</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Fees</h3>
+                <p>25 Students</p>
+            </div>
+
+            <div class="card">
+                <h3>Examinations</h3>
+                <p>Upcoming</p>
+            </div>
+        </section>
+
+        <section id="students">
+            <h2>Student Registration</h2>
+
+            <form id="studentForm">
+                <input type="text" id="studentName"
+                    placeholder="Enter student name" required>
+
+                <input type="text" id="studentUSN"
+                    placeholder="Enter USN" required>
+
+                <input type="email" id="studentEmail"
+                    placeholder="Enter email" required>
+
+                <button type="submit">Register Student</button>
+            </form>
+
+            <h3>Registered Students</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>USN</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentList"></tbody>
+            </table>
+        </section>
+
+        <section id="attendance">
+            <h2>Attendance Management</h2>
+            <p>Monitor student attendance regularly.</p>
+            <p>Current attendance: 95%</p>
+        </section>
+
+        <section id="fees">
+            <h2>Fee Management</h2>
+            <p>Check your fee payment status.</p>
+            <p>Status: Payment pending for some students.</p>
+        </section>
+
+        <section id="results">
+            <h2>Examination Results</h2>
+            <p>Examination results will be displayed here.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 College Management System</p>
+        <p>Developed for DevOps Practical</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
